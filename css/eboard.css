@@ -1,0 +1,46 @@
+.eboard {
+  display: flex;
+  flex-direction: column;
+  gap: 3.5rem;
+  margin-top: 2.5rem;
+}
+
+.eboard-member {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+}
+
+.eboard-member:nth-child(even) {
+  flex-direction: row-reverse;
+}
+
+.eboard-member:nth-child(even) .eboard-text {
+  text-align: right;
+}
+
+.eboard-photo {
+  flex: 0 0 auto;
+  width: 220px;
+  height: 275px;
+  object-fit: cover;
+}
+
+.eboard-text h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.35rem;
+  font-weight: 600;
+}
+
+.eboard-role {
+  display: block;
+  margin-top: 0.15rem;
+  font-size: 0.95rem;
+  font-style: italic;
+  font-weight: normal;
+  color: var(--darknavy);
+}
+
+.eboard-text p {
+  margin: 0;
+}

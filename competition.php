@@ -15,23 +15,23 @@
 </style>
 
 <h1 class="title" page="competition">
-    2025 Wisconsin-Dairyland Programming Competition
+    2027 Wisconsin-Dairyland Programming Competition
 </h1>
 
 <center>
-    <div class='reg_message' style="display: none" id="reg-open-soon">
+    <div class='reg_message' style="display: block" id="reg-open-soon">
         <h2>Registration will open soon!</h2>
-        <p>Registration for the <span class="competition-year"></span> competition will open soon!</p>
+        <p>Registration for the 2027 competition will open soon!</p>
     </div>
     <div class='reg_message' style="display: none" id="reg-open">
         <h2>Registration is open!</h2>
-        <p>Registration for the 2025 competition is now open.  Teams can register here.  Registration is open until March 17th, 2025 11:59 PM Central Time!</p>
+        <p>Registration for the 2027 competition is now open.  Teams can register here.  Registration is open until March 17th, 2027 11:59 PM Central Time!</p>
     </div>
     <div class='reg_message' style="display: none" id="reg-live">
         <h2>Competition Day!</h2>
         <p>Head over to <a href="https://codeabac.us" target="_blank">Abacus</a></p>
     </div>
-    <div class='reg_message' style="display: block" id="reg-ended">
+    <div class='reg_message' style="display: none" id="reg-ended">
         <h2>Registration has ended!</h2>
         <!-- <p>Head over to <a href="https://codeabac.us" target="_blank">Abacus</a> to start practicing for the big day!</p> -->
     </div>
@@ -117,10 +117,11 @@
 </p>
 
 <h3>Date:</h3>
-<p>April 16th 2025</p>
+<p>TBD</p>
 
 <h3>Schedule:</h3>
-<ul>
+<p>TBD</p>
+<!--ul>
     <li>Registration/Welcome: <b>8:00 AM - 8:30 AM</b></li>
     <li>Practice Problem: <b>8:30 AM - 9:00 AM</b></li>
     <li>Competition: <b>9:00 AM - 12:00 PM</b></li>
@@ -129,18 +130,9 @@
     </ul>
     <li>Lunch Break: <b>12:15 PM - 1:00 PM</b></li>
     <li>Awards: <b>1:00 PM - 2:00 PM</b></li>
-</ul>
+</ul-->
     
 
-<div id="reg-section" style="display: block">
-    <h3>Register</h3>
-    <p id="reg-coming-soon" style="display: none">Registration coming soon!</p>
-    <div id="reg-button" style="display: none">
-        <a href="/register"><button class="register">Register</button></a>
-        <p><i>Registration closes <span class="reg-end"></span> Central Time</i></p>
-    </div>
-
-</div>
 <!-- <div>
     <center>
         <h3>Our Sponsors</h3>
