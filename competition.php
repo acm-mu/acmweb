@@ -40,15 +40,15 @@
         <p>Check back here next year for more information on next year's competition!</p>
     </div>
     <br />
-    <a href="/archive/prep/q0">
+    <!-- <a href="/archive/prep/q0">
         <button class="java">Java Preparation</button>
-    </a>
+    </a-->
     <!--<a href="https://codeabac.us/blue/practice">
         <button class="abacus">>_ Abacus</button>
     </a>-->
-    <a href="/scratch_prep">
+    <!--a href="/scratch_prep">
         <button class="scratch">Scratch Preparation</button>
-    </a>
+    </a-->
 </center>
 
 <p>
