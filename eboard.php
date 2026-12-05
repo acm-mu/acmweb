@@ -29,7 +29,7 @@ $eboard = [
         'bio'   => "Ethan is a senior majoring in computer science with minors in cybersecurity, information systems, and Spanish. Outside of ACM Ethan helps lead Marquette’s Spanish honor society, and works for the university’s office of advancement. He has been participating in the Wisconsin-Dairyland Programming Competition for the past three years and is excited for another successful year.",
     ],
     [
-        'name'  => 'Luke Shaba',
+        'name'  => 'Luke Sharba',
         'role'  => 'Webmaster',
         'photo' => 'webmaster.jpg',
         'bio'   => "Luke is a senior majoring in Computer Science with a minor in Mathematics. He also works as a math tutor with Marquette’s Tutoring Program and enjoys playing the saxophone in an OPM band. This year he’s taking on the role of webmaster and ensuring that our website will be set up for competition day.",

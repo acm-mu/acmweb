@@ -52,85 +52,80 @@
 </center>
 
 <p>
-    The Wisconsin-Dairyland chapter of the CSTA, in conjunction with the Marquette University chapters of ACM and
-    UPE, welcomes high school students with Java, Python or Scratch programming experience to participate in a morning
-    of computer science problem solving and/or storytelling.
-
+    Marquette University chapters of ACM, ACM-W, and Upsilon Pi Epsilon welcome high school students to participate in a morning of computer science problem solving, design, and storytelling! 
+    Students will have the opportunity to demonstrate their skills in Java, Python, or Scratch; or use their abilities in the general areas covered by AP Computer Science Principles. 
+    This year we are planning on holding both virtual and in-person options for the competition on April 14th, 2027.
     <br /> <br />
 
-    This Competition features three divisions:
+    This Years Wisconsin-Dairyland Competition will feature three divisions:
 
     <br />
 </p>
 
-<h2>Java/Python Division (Blue)</h2>
+<h2>Blue Division (Java/Python)</h2>
 <p>
-    A traditional team-based programming competition, modeled on the ACM International Collegiate Programming Contest.
-    Teams of three or four students will have three hours and two computers to work collaboratively to solve problems
-    similar in scope to Advanced Placement Computer Science exam questions. Points will be awarded based on the number of
-    problems correctly solved and the time taken to solve, with appropriate penalties for incorrect submissions.
+    A traditional team-based programming competition, modeled on the Association for Computing Machinery (ACM) International Collegiate Programming Contest (ICPC). 
+    Teams of 3 or 4 students will have three hours and two computer workstations to collaboratively solve problems similar in scope to Advanced Placement Computer Science (AP CS) exam questions. 
+    Points will be awarded based on the number of problems correctly solved and the time taken to submit a working solution, with appropriate penalties for incorrect submissions. 
+    Development environments available will only include <a href="https://www.eclipse.org/" target="_blank" rel="noreferrer">Eclipse</a>. 
+    We recognize schools might use different IDE’s but due to the increase of AI presence in other tools, we are only allowing Eclipse this year.
 </p>
 
+<h2>Gold Division (Scratch)</h2>
 <p>
-    The International Collegiate Programming Contest is an algorithmic programming contest for college students. Teams of
-    three, representing their university, work to solve the most real-world problems, fostering collaboration, creativity,
-    innovation, and the ability to perform under pressure. Through training and competition, teams challenge each other to
-    raise the bar on the possible. Quite simply, it is the oldest, largest, and most prestigious programming contest in
-    the world.
+     Teams of 2 or 3 students will have three hours and one computer workstation to implement <a href="https://scratch.mit.edu/" target="_blank" rel="noreferrer">Scratch</a> challenges.  
+     Submissions will be judged on use of key Scratch constructs, creativity, and theme correspondence (how closely submitted projects complete the posed task). 
+     This division will be suitable for introductory students with any level of familiarity with Scratch. 
+     Students <b>MUST</b> bring their own laptops to compete in this division.
 </p>
-<!-- <a href="https://www.eclipse.org/">Eclipse</a>, 
-    <a href="https://netbeans.org/">NetBeans</a>, 
-    WordPad + JDK, 
-    <a href="https://www.cygwin.com/">Cygwin tools</a>, 
-    <a href="https://www.bluej.org/">BlueJ</a>, and 
-    <a href="https://www.jetbrains.com/idea/">IntelliJ</a>.
 
-    <br />
-    <p>
-        You may find it useful to review our <a href="/assets/2019bluerules.pdf">Competition Rules</a>, and Java
-        Preparation Notes <i>(Python Preparation Notes coming soon)</i>.
-    </p> -->
-<!-- </p> -->
-<h2>Open/Scratch Division (Gold)</h2>
+<h2>Eagle Division (AP CSP) (Different from last year)</h2>
 <p>
-    A team-based programming competition for high school students just beginning their programming education.
-    Teams of two or three students will have three hours to work collaboratively to solve problems focused on
-    logic, mathematics, and creativity. Points will be awarded based on the number of problems correctly solved
-    and original creative ideas. Appropriate penalties will be deducted for incorrect submissions or academic
-    dishonesty. Each question is written using <a href="https://scratch.mit.edu/" target="_blank" rel="noreferrer">Scratch</a>,
-    an event driven, block-based, visual programming language developed at
-    the <a href="https://www.media.mit.edu/" target="_blank" rel="noreferrer">MIT Media Lab</a> at the Massachusetts Institute of Technology.
+    Teams of 2 or 3 students will be working together to solve one challenge statement and present their solution, similar to the concepts tested in the AP Computer Science Principles exam. 
+    This year we are changing this division slightly and rather than one general problem, we are requiring a business proposal. 
+    We will give students a client and a problem to solve that includes computer science. 
+    Students will have 2 hours to create a proposal and then present to 2 panels of judges. 
+    We will also have some specific requirements announced day of, like budgeting, requirements, models and more. 
+    Students must bring their own laptop. 
+    While access to the internet is permitted, AI is prohibited, and teams will be disqualified if they use it. 
 </p>
-<!-- <p>You may find it useful to review our Scratch Preparation Notes.</p> -->
-<h2>AP Computer Science Principles (Eagle)</h2>
+<h2>Artificial Intelligence Policy</h2>
 <p>
-    Teams of two to four students will be working together to solve a problem that is present in society and is awaiting a technological
-    solution. The students then have three hours to develop a solution using their knowledge of computer science principles and technologies. Students are
-    not required to write code or create a working prototype, but rather have a flushed out, technical solution. At the end of the three hours, each team will
-    present (5 – 10 minutes) their solution to a small board of faculty members. The faculty will ask a few questions and ultimately vote on a winner. We will
-    have a Google Meet call where students will present and gain feedback the feedback mentioned earlier.
+    We are not allowing the use of AI at our competition. 
+    Violation of this policy may result in immediate disqualification of the team. 
+    Virtual students are held to the same academic integrity standards. 
+    We understand that AI is a tool, but in order to prevent unfair advantages or different models, we want to see what students accomplish on their own. 
 </p>
+
 <h2>Logistics</h2>
 <h3>Location</h3>
 <p>
-    Hybrid (Virtual and In-Person)
+    <b>Marquette University or Virtually</b>
 </p>
-
+<p>
+    1313 W. Wisconsin Ave, Milwaukee, WI 53233 (Katharine Reed Cudahy Hall).  
+    We are offering a virtual option for teams who otherwise cannot make it in-person on the day of the competition.
+</p>
 <h3>Date:</h3>
-<p>TBD</p>
+<p>Wednesday, April 14th, 2027</p>
 
 <h3>Schedule:</h3>
-<p>TBD</p>
-<!--ul>
+<ul>
     <li>Registration/Welcome: <b>8:00 AM - 8:30 AM</b></li>
-    <li>Practice Problem: <b>8:30 AM - 9:00 AM</b></li>
-    <li>Competition: <b>9:00 AM - 12:00 PM</b></li>
+    <li>Eagle Division: </li>
     <ul>
+        <li>Competition: <b>8:30 AM - 10:30 AM</b></li>
+        <li>Judging and Presentations: <b>10:30 AM - 12:30 PM</b></li>
+    </ul>
+    <li>Blue/Gold Division: <b>8:30 AM - 9:00 AM</b></li>
+    <ul>
+        <li>Practice Problems: <b>8:30 AM - 9:00 AM</b></li>
+        <li>Competition: <b>9:00 AM - 12:00 PM</b></li>
         <li>Scoreboard Turns Off: <b>11:30 AM</b></li>
     </ul>
-    <li>Lunch Break: <b>12:15 PM - 1:00 PM</b></li>
+    <li>Lunch: <b>12:15 PM - 1:00 PM</b></li>
     <li>Awards: <b>1:00 PM - 2:00 PM</b></li>
-</ul-->
+</ul>
     
 
 <!-- <div>
