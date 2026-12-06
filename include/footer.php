@@ -4,18 +4,18 @@
         <img class='acmlogo' src='/assets/acmlogo.png'>
     </a>
     <div id='social-links'>
-        <a target='_blank' href='https://github.com/acm-mu'>
+        <a target='_blank' href='https://github.com/acm-mu/acmweb'>
             <img src='/assets/github.png'>
         </a>
-        <a target='_blank' href='https://twitter.com/acmmu_'>
+        <!--a target='_blank' href='https://twitter.com/acmmu_'>
             <img src='/assets/twitter.png'>
-        </a>
+        </a-->
         <a target='_blank' href='https://instagram.com/acm_mu/'>
             <img src='/assets/instagram.png'>
         </a>
-        <a target='_blank' href='https://facebook.com/acmmu/'>
+        <!--a target='_blank' href='https://facebook.com/acmmu/'>
             <img src='/assets/facebook.png'>
-        </a>
+        </a-->
         <a target='_blank' href='https://discord.gg/KHD9dsx'>
             <img src='/assets/discord.png'>
         </a>
